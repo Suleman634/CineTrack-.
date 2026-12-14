@@ -9,7 +9,7 @@ Written in Kotlin with a code-built UI. Movie and TV data comes from TMDB.
 
 1. Create `local.properties` in the project root and add your own token:
    `TMDB_ACCESS_TOKEN=your_token_here`
-2. Run `./gradlew assembleDebug`.
+2. Run `gradle assembleDebug`.
 
 The token is never committed to the repository.
 
