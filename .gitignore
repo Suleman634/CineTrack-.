@@ -2,3 +2,10 @@ local.properties
 build/
 .gradle/
 *.bak
+.kotlin/
+MainActivity_backup.kt
+launcher_icons_backup/
+*_functions.txt
+project_info.txt
+remaining_screens.txt
+tmdb_pieces.txt
